@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>POWER OF PANEL</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <header class="header">
+    <h1>POWER OF PANEL</h1>
+    <p>REAL ENGINE SERVER • LIVE MODE</p>
+  </header>
+
+  <section class="card time-card">
+    <div>
+      <span class="label">SERVER DATE</span>
+      <span class="value" id="date"></span>
+    </div>
+    <div>
+      <span class="label">SERVER TIME</span>
+      <span class="value" id="time"></span>
+    </div>
+  </section>
+
+  <section class="card countdown-card">
+    <div class="label center">COUNTDOWN</div>
+    <div class="timer" id="timer">--</div>
+    <div class="status">
+      <span id="state">ENGINE SYNCING</span>
+      <span class="badge">AUTO MODE</span>
+    </div>
+  </section>
+
+  <section class="card result-card center">
+    <div class="label">RESULT DISPLAY</div>
+    <div class="result">?</div>
+    <div class="tags">
+      <span class="tag">BIG / SMALL</span>
+      <span class="tag">COLOR</span>
+    </div>
+  </section>
+
+  <section class="card engine-card">
+    <div class="label">ENGINE STATUS</div>
+    <ul>
+      <li>ENGINE : ONLINE</li>
+      <li>SYNC : OK</li>
+      <li>LATENCY : LIVE</li>
+      <li>MODE : REALTIME</li>
+    </ul>
+  </section>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
